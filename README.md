@@ -2,8 +2,8 @@
 Ecosistema de gestion IT
 
 
-## JANUS
+### JANUS
 Gestión de inventario
 
-## HEIMDALL
+### HEIMDALL
 Gestión de identidades
