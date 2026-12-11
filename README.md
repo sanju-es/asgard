@@ -5,4 +5,4 @@ Ecosistema de gestion IT
 [Gestión de inventario](https://github.com/sanju-es/asgard-janus)
 
 ### HEIMDALL
-Gestión de identidades
+[Gestión de identidades](https://github.com/sanju-es/heimdall)
