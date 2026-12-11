@@ -1,4 +1,4 @@
-# asgard
+# ASGARD
 ## Un ecosistema modular compuesto dos (de momento😜) aplicaciones autónomas. Cada una funciona por sí sola con valor completo, pero al integrarse trabajan como una sola plataforma, eliminando fricciones y multiplicando sus capacidades.
 
 ### JANUS 
