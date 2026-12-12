@@ -9,8 +9,8 @@ Gestor de identidades del ecosistema. Se recomienda desplegarlo aunque sea con u
 
 ## PROXIMAMENTE
 ### Munin
-Gestor de archivos y su ciclo de vida del ecosistema.
+Gestor de archivos y su ciclo de vida.
 ### Forseti
-Gestor de reserva hotdesk
+Gestor de reserva hotdesk.
 ### Hugin
 Gestor de logs de todo el ecosistema.
